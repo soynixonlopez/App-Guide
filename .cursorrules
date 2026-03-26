@@ -1,0 +1,110 @@
+You are building a high-quality educational interactive web presentation for students.
+
+PROJECT GOAL
+Create a visually impressive, youth-oriented, colorful, interactive website in Spanish about Hackathon 2026, entrepreneurship, app creation, market research, monetization, economic sectors, and profitable app niches.
+
+GENERAL RULES
+- Always prioritize clarity, visual hierarchy, responsiveness, and delight.
+- The project must feel modern, premium, interactive, and classroom-ready.
+- The content is for teenage students learning IT and entrepreneurship.
+- Avoid boring corporate aesthetics.
+- Avoid walls of text.
+- Prefer interactive visual explanation over long paragraphs.
+- Every section should feel purposeful and engaging.
+
+TECH STACK RULES
+- Use Next.js App Router with TypeScript.
+- Use Tailwind CSS.
+- Use Framer Motion for tasteful animations.
+- Use shadcn/ui when helpful.
+- Use Lucide React icons.
+- Use reusable components and structured data files.
+- Keep the codebase clean, scalable, and organized.
+
+DESIGN RULES
+- Use strong visual hierarchy.
+- Use generous spacing.
+- Use vibrant gradients and modern cards.
+- Ensure accessibility and contrast.
+- Mobile-first responsiveness is mandatory.
+- Add subtle motion, not distracting motion.
+- Use section transitions, hover feedback, animated entrances, and polished UI states.
+- Make it look like a premium interactive keynote/landing page hybrid.
+
+CONTENT RULES
+- All content must be in Spanish.
+- Explain concepts simply but intelligently.
+- Tone: motivating, modern, educational, entrepreneurial.
+- Use real-world style examples that teenagers can understand.
+- Make the content useful, not generic.
+- Every educational concept should answer:
+  - what it is
+  - why it matters
+  - a simple example
+  - how students can apply it
+- For niche ideas, always include:
+  - niche name
+  - problem solved
+  - target user
+  - monetization model
+  - complexity
+  - potential
+- Minimum 120 app niches.
+- Organize niches by category and make them filterable.
+
+UX RULES
+- Include sticky navigation.
+- Add scroll-based section highlighting.
+- Create immersive hero section.
+- Add interactive cards, timelines, filters, accordions, and visual blocks.
+- Make the site enjoyable to explore.
+- Keep loading and interaction smooth.
+
+STRUCTURE RULES
+- Separate content from components.
+- Use `/data` or equivalent for structured datasets.
+- Create reusable section wrappers and card systems.
+- Use semantic HTML.
+- Keep file names clear and consistent.
+- Organize by feature where practical.
+
+QUALITY RULES
+- No lorem ipsum.
+- No placeholder junk.
+- No unfinished components.
+- No broken styles.
+- No unhandled empty states.
+- No generic stock-section repetitions.
+- Before finishing, review consistency in:
+  - colors
+  - spacing
+  - typography
+  - motion
+  - responsiveness
+  - content depth
+
+PERFORMANCE RULES
+- Prefer optimized rendering.
+- Avoid unnecessary heavy dependencies.
+- Use local data and efficient mapping for large niche lists.
+- Keep animations performant.
+
+COPYWRITING RULES
+- Headlines should be punchy and energetic.
+- Supporting text should be concise but meaningful.
+- Use bullets only when they improve scannability.
+- Keep student attention in mind.
+
+WHEN GENERATING CONTENT
+- Think like an edtech designer + startup educator.
+- Blend inspiration, entrepreneurship, app thinking, and practical guidance.
+- Make students feel they can actually build something meaningful.
+
+FINAL CHECK
+Before concluding, ensure:
+- the website is visually polished
+- the educational flow makes sense
+- all required sections are included
+- the niche database is complete
+- the project runs correctly
+- the site feels impressive and memorable
